@@ -1,0 +1,4 @@
+# Pertinent information regarding established problem.
+
+>  ### Advance in sensing and qualifying raw material according to surface characteristics in connection with rapid growth in computing and software technology as well as considerable enhancements and related electrical component made it possible to rely on sorting process. As the modern world demands the work to be quick ,here comes sorting machine to bolster their work.
+> ### **_The chocolate sorter _**project based on their respective sizes involves separation and storage process. There are different sorters in the industrial plants to make the work more easier by sorting out the items in large quantity, which use conveyer system. Furthermore, growing technological manufactures are other optimistic factors in growing the acceptance of sorting machine.              
